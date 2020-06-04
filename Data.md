@@ -12,7 +12,10 @@ This data was obtained from the New York Times through Github. We use the data t
 
 This data was obtained from the Integrated Postsecondary Education Data System. We downloaded all the datasets and merged them to a dataset of more than 340 variables describing different statistics and characteristics of the school such as endowment, assets, liabilities, enrolment, housing, number and average salaries of staff, etc.
 
-### Cleaning
+### Merging the Data
+
+***
+
 
 ## Picking Significant Variables
 ### Key Variables
