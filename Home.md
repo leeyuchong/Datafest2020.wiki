@@ -23,6 +23,20 @@ This data was obtained from the Integrated Postsecondary Education Data System. 
 
 ### Cleaning
 
+## Picking Significant Variables
+# Key Variables
+- Distcrs: Whether remote courses are offered (Dummy variable)
+- Applications: Number of applications per year
+- Endowment: School endowment in dollars
+- alloncam: Whether all students are required to stay on campus (Dummy variable)
+- board: Whether room and board is provided (Categorical variable)
+- number_locations: number of locations students are from (out-of-state and international)
+- county: number of COVID-19 cases in the county
+- saeq9at: average salary for instructional staff (specifically for associate professors) equated to a 9-month contract total
+- sanin: salary outlays for full-time staff
+  - sanin04: archivsts, curators, librarians/library technicians and people in academic affairs and other educational services
+  - sanin05: management positions
+  - sanin08: community, social services, legal, arts, design, entertainment, sports and media
 
 ## Sentiment Analysis
 
