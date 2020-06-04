@@ -24,7 +24,7 @@ This data was obtained from the Integrated Postsecondary Education Data System. 
 ### Cleaning
 
 ## Picking Significant Variables
-# Key Variables
+### Key Variables
 - Distcrs: Whether remote courses are offered (Dummy variable)
 - Applications: Number of applications per year
 - Endowment: School endowment in dollars
