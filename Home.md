@@ -12,12 +12,3 @@ Our initial hypothesis of tying the sentiment score to the plans of the college,
 
 ## Concluding Remarks
 The model informed us that schools are heavily subject to states’ financial support, while students’ demographics (foreigners or native). Researchers have concurred that large and/or private schools were more likely to weather the disruption, while smaller and/or public schools whose incomes depend primarily on domestic students.
-
-## Sentiment Analysis
-
-## Multinomial Logistic Regression
-
-## Multi-level Multiple Linear Regression
-
-## Mixed Model
-
